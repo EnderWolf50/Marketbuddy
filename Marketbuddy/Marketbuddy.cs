@@ -21,6 +21,7 @@ namespace Marketbuddy
     public unsafe class Marketbuddy : IDalamudPlugin
     {
         private const string commandName = "/mbuddy";
+        private IDalamudPluginInterface.LanguageChangedDelegate? refreshCommandHelp;
 
         internal PluginUI PluginUi { get; private set; }
 
@@ -35,15 +36,17 @@ namespace Marketbuddy
             try
             {
                 DalamudInitialize(pluginInterface);
+                Loc.Init(pluginInterface);
                 
                 MarketGuiEventHandler = new MarketGuiEventHandler();
 
                 PluginUi = new PluginUI(this);
 
-                Common.Dalamud.CommandManager.AddHandler(commandName, new CommandInfo(OnCommand)
-                {
-                    HelpMessage = "Show plugin configuration window."
-                });
+                var commandInfo = new CommandInfo(OnCommand);
+                refreshCommandHelp = _ => commandInfo.HelpMessage = Loc.T("Show plugin configuration window.");
+                refreshCommandHelp(pluginInterface.UiLanguage);
+                Common.Dalamud.CommandManager.AddHandler(commandName, commandInfo);
+                pluginInterface.LanguageChanged += refreshCommandHelp;
 
                 PluginInterface.UiBuilder.Draw += DrawUi;
                 PluginInterface.UiBuilder.OpenConfigUi += DrawConfigUi;
@@ -66,6 +69,9 @@ namespace Marketbuddy
             PluginUi.Dispose();
             MarketGuiEventHandler.Dispose();
             Commons.Dispose();
+            if (refreshCommandHelp is not null)
+                PluginInterface.LanguageChanged -= refreshCommandHelp;
+            Loc.Dispose();
         }
 
         private void OnCommand(string command, string args)

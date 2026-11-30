@@ -1,0 +1,101 @@
+id	file	line	state	priority	en	terms	zh	note
+ed4ec65339	Marketbuddy/Common/Commons.cs	37	log	-	Error unloading plugin			
+00a7889e2d	Marketbuddy/Common/Commons.cs	45	log	-	hooking function at {0:X}			
+36533ae1ac	Marketbuddy/Common/HookWrapper.cs	44	log	-	Disposing of {cdelegate}			
+04a87bc2a1	Marketbuddy/IPCManager.cs	18	preserve	-	Marketbuddy.Lock			
+20bb1aa28e	Marketbuddy/IPCManager.cs	19	preserve	-	Marketbuddy.Unlock			
+cd3778c561	Marketbuddy/IPCManager.cs	20	preserve	-	Marketbuddy.IsLocked			
+e212efe059	Marketbuddy/IPCManager.cs	25	preserve	-	Marketbuddy.Lock			
+0fbaab14f5	Marketbuddy/IPCManager.cs	26	preserve	-	Marketbuddy.Unlock			
+4c168a413b	Marketbuddy/IPCManager.cs	27	preserve	-	Marketbuddy.IsLocked			
+de9b7aebab	Marketbuddy/MarketGuiEventHandler.cs	28	preserve	-	ItemSearchResult			
+a273cbce67	Marketbuddy/MarketGuiEventHandler.cs	30	preserve	-	RetainerSell			
+bcb4376fac	Marketbuddy/MarketGuiEventHandler.cs	31	preserve	-	ItemSearchResult			
+d7ff5db691	Marketbuddy/MarketGuiEventHandler.cs	32	preserve	-	RetainerSellList			
+858e603f9e	Marketbuddy/MarketGuiEventHandler.cs	33	preserve	-	RetainerSellList			
+9692abd9fa	Marketbuddy/MarketGuiEventHandler.cs	41	log	-	AddonRetainerSellList.OnFinalize (known: {0:X})			
+94b4c9c483	Marketbuddy/MarketGuiEventHandler.cs	44	log	-	AddonRetainerSellList.OnFinalize (unk. have {0:X} got {1:X})			
+c5992e895f	Marketbuddy/MarketGuiEventHandler.cs	51	log	-	AddonRetainerSellList.OnSetup (got: {0:X})			
+241e68eeec	Marketbuddy/MarketGuiEventHandler.cs	57	log	-	AddonItemSearchResult.OnSetup			
+bee9d555c2	Marketbuddy/MarketGuiEventHandler.cs	76	log	-	Houston, we have a problem			
+e0c61ea44f	Marketbuddy/MarketGuiEventHandler.cs	83	log	-	AddonRetainerSell.OnSetup			
+bd8ced4c5d	Marketbuddy/MarketGuiEventHandler.cs	94	translate	P0	[Marketbuddy] Clipboard does not contain a valid price	Price=價格#Addon:1952:0	[Marketbuddy] 剪貼簿中沒有有效的價格	
+f702151413	Marketbuddy/MarketGuiEventHandler.cs	109	log	-	Houston, we have a problem			
+affc14698c	Marketbuddy/MarketGuiEventHandler.cs	141	translate	P0	[Marketbuddy] Error getting price per item or setting the new price. Use /xllog to see the error and submit it in a github issue	Asking Price=單價#Addon:933:0;Price=價格#Addon:1952:0	[Marketbuddy] 取得單價或設定新價格時發生錯誤。請使用 /xllog 查看錯誤，並在 GitHub 建立議題回報	
+4aa40d900e	Marketbuddy/MarketGuiEventHandler.cs	142	log	-	Error getting price per item or setting the new price			
+d2f8b79793	Marketbuddy/MarketGuiEventHandler.cs	162	preserve	-	ItemSearchResult			
+b1bf1b7e02	Marketbuddy/MarketGuiEventHandler.cs	164	preserve	-	RetainerSell			
+59a471e956	Marketbuddy/MarketGuiEventHandler.cs	165	preserve	-	ItemSearchResult			
+a7e11034be	Marketbuddy/MarketGuiEventHandler.cs	166	preserve	-	RetainerSellList			
+a0b507010a	Marketbuddy/MarketGuiEventHandler.cs	167	preserve	-	RetainerSellList			
+8ab16a9ef5	Marketbuddy/MarketGuiEventHandler.cs	172	preserve	-	RetainerSell			
+bf80288c56	Marketbuddy/MarketGuiEventHandler.cs	176	log	-	Unexpected fields in addon RetainerSell			
+be3c7b97b6	Marketbuddy/MarketGuiEventHandler.cs	182	log	-	componentNumericInput: {0}			
+c8489147bb	Marketbuddy/MarketGuiEventHandler.cs	182	log	-	X			
+49d0b351f6	Marketbuddy/MarketGuiEventHandler.cs	183	log	-	componentNumericInput: {0}			
+114a55ce76	Marketbuddy/MarketGuiEventHandler.cs	183	log	-	X			
+743c2f3be8	Marketbuddy/MarketGuiEventHandler.cs	193	log	-	qty: {0}			
+56d9c242a7	Marketbuddy/MarketGuiEventHandler.cs	205	log	-	Asking price of {0} gil set and copied to clipboard.	Asking Price=單價#Addon:933:0		
+d3f7a706f8	Marketbuddy/MarketGuiEventHandler.cs	211	preserve	-	ItemSearchResult			
+72d1d8f29d	Marketbuddy/MarketGuiEventHandler.cs	231	log	-	component={0:X}, childCount={1}, target={2:X}, gotit={3:X}			
+8d5b5380a8	Marketbuddy/MarketGuiEventHandler.cs	236	preserve	-	ItemSearch			
+3a2c119fe8	Marketbuddy/MarketGuiEventHandler.cs	237	log	-	1			
+0684315373	Marketbuddy/MarketGuiEventHandler.cs	240	log	-	2			
+7491a90dca	Marketbuddy/MarketGuiEventHandler.cs	243	log	-	3			
+331edcd866	Marketbuddy/MarketGuiEventHandler.cs	249	log	-	singlePriceNode == null {0}			
+a8880743f8	Marketbuddy/MarketGuiEventHandler.cs	254	parser	-	{0}			
+bdedf42a90	Marketbuddy/MarketGuiEventHandler.cs	254	parser	-				
+a31a02ca8b	Marketbuddy/MarketGuiEventHandler.cs	255	parser	-	,			
+7e5c9e8b4b	Marketbuddy/MarketGuiEventHandler.cs	255	parser	-				
+2a5baa48d3	Marketbuddy/MarketGuiEventHandler.cs	256	parser	-	 			
+0e8bda5cf0	Marketbuddy/MarketGuiEventHandler.cs	256	parser	-				
+7d72a48277	Marketbuddy/MarketGuiEventHandler.cs	257	parser	-	.			
+6adc554ec0	Marketbuddy/MarketGuiEventHandler.cs	257	parser	-				
+03b92375de	Marketbuddy/MarketGuiEventHandler.cs	260	log	-	priceString: '{0}', original: '{1}'			
+6c9b0f6f8e	Marketbuddy/Marketbuddy.cs	23	preserve	-	/mbuddy			
+f095fba61c	Marketbuddy/Marketbuddy.cs	32	preserve	-	Marketbuddy			
+f49361ae1b	Marketbuddy/Marketbuddy.cs	46	translate	P0	Show plugin configuration window.		顯示插件設定視窗。	
+410fb7528f	Marketbuddy/Marketbuddy.cs	59	log	-	Error loading plugin			
+36586c7670	Marketbuddy/Marketbuddy.json	4	hardcoded	P0	Less clicks, more gil!	Gil=Gil#Item:1:0	少點幾下，多賺 Gil！	
+112a9f4161	Marketbuddy/Marketbuddy.json	5	hardcoded	P0	Helper for your day-to-day market operations.	Market=市場#Addon:6556:0	協助你處理日常市場操作。	
+ffa3a8e4fc	Marketbuddy/PluginUI.cs	57	internal-id	-	Marketbuddy_stacklimit			
+6bd8c6fa42	Marketbuddy/PluginUI.cs	61	translate	P1	Limit stack size to 	Stack Size=打包數量#Addon:7874:0	將打包數量限制為 	
+2c31e355c3	Marketbuddy/PluginUI.cs	66	translate	P1	items		個	
+e52e87cb3c	Marketbuddy/PluginUI.cs	76	internal-id	-				
+9d6e308511	Marketbuddy/PluginUI.cs	81	internal-id	-				
+b44b50a2e2	Marketbuddy/PluginUI.cs	88	translate	P1	undercut		壓價	glossary: undercut=壓價
+5b05cb5e24	Marketbuddy/PluginUI.cs	99	preserve	-	Marketbuddy config			
+78154b1a0a	Marketbuddy/PluginUI.cs	110	translate	P1	Lock commands has been received from these plugins and Marketbuddy operation is fully halted:	Lock=鎖定#Addon:3060:0	已收到下列插件的鎖定指令，Marketbuddy 已完全停止運作：	
+4334b96ed1	Marketbuddy/PluginUI.cs	111	preserve	-	{0}			
+0ef0cf6137	Marketbuddy/PluginUI.cs	111	preserve	-	\n			
+1e53f4268f	Marketbuddy/PluginUI.cs	112	translate	P1	Release locks	!Release=放生#Addon:15222:0;Lock=鎖定#Addon:3060:0	解除鎖定	
+4714f0ed11	Marketbuddy/PluginUI.cs	119	translate	P1	Open current prices list when adjusting a price	Adjust Price=調整價格#Addon:930:0;Price=價格#Addon:1952:0	調整價格時開啟目前價格列表	
+640f8c545b	Marketbuddy/PluginUI.cs	124	translate	P1	Holding SHIFT {0}		按住 SHIFT 會{0}	
+b10a3edfd3	Marketbuddy/PluginUI.cs	124	translate	P1	prevents the above		阻止上述操作	
+70cdf6a1cb	Marketbuddy/PluginUI.cs	124	translate	P1	does the above		執行上述操作	
+63fdee8851	Marketbuddy/PluginUI.cs	130	translate	P1	Holding CTRL pastes a price from the clipboard and confirms it	Price=價格#Addon:1952:0;Confirm=確定#Addon:937:0	按住 CTRL 會從剪貼簿貼上價格並確定	
+b6ee3ad3b0	Marketbuddy/PluginUI.cs	135	translate	P1	Open price history together with current prices list	Price=價格#Addon:1952:0;History=交易履歷#Addon:1970:0	開啟目前價格列表時一併開啟交易履歷	
+7c3e539ddb	Marketbuddy/PluginUI.cs	140	translate	P1	Holding ALT {0}		按住 ALT 會{0}	
+8bd4fe324c	Marketbuddy/PluginUI.cs	140	translate	P1	prevents the above		阻止上述操作	
+31ec83dfe2	Marketbuddy/PluginUI.cs	140	translate	P1	does the above		執行上述操作	
+36d34b2e0f	Marketbuddy/PluginUI.cs	148	internal-id	-				
+45d1a39fff	Marketbuddy/PluginUI.cs	153	internal-id	-				
+daadf4f414	Marketbuddy/PluginUI.cs	160	translate	P1	undercut over the selected price	Price=價格#Addon:1952:0	在選取的價格上壓價	glossary: undercut=壓價
+579f248df1	Marketbuddy/PluginUI.cs	164	translate	P1	Clicking a price copies that price with a {0} undercut to the clipboard	Price=價格#Addon:1952:0	點選價格時，將壓價 {0} 後的價格複製到剪貼簿	glossary: undercut=壓價
+3f54fb9702	Marketbuddy/PluginUI.cs	170	translate	P1	Clicking a price sets your price as that price with a {0} undercut	Price=價格#Addon:1952:0	點選價格時，將你的價格設為壓價 {0} 後的價格	glossary: undercut=壓價
+f13e6c62cb	Marketbuddy/PluginUI.cs	181	translate	P1	Closes the price list and confirms the new price after selecting it from the list	!price list=市場價格調查報告#EventItem:2000460:0;Price=價格#Addon:1952:0;Confirm=確定#Addon:937:0	從列表選取價格後，關閉價格列表並確定新價格	
+01380464f9	Marketbuddy/PluginUI.cs	192	translate	P1	Limit stack size to	Stack Size=打包數量#Addon:7874:0	將打包數量限制為	
+b5564d1adb	Marketbuddy/PluginUI.cs	197	translate	P1	items		個	
+146458868f	Marketbuddy/PluginUI.cs	201	translate	P1	Adjust maximum stack size in retainer sell list UI	Stack Size=打包數量#Addon:7874:0;Retainer=僱員#Addon:910:0;Markets=出售品列表#Addon:950:0	在僱員出售品列表介面調整打包數量上限	
+d53ecafc45	Marketbuddy/PluginUI.cs	208	translate	P1	Position (relative to top left)		位置（相對於左上角）	
+8cb804e53c	Marketbuddy/PluginUI.cs	209	preserve	-	%.0f			
+d82e5970c4	Marketbuddy/PluginUI.cs	218	internal-id	-				
+0f66762642	Marketbuddy/PluginUI.cs	218	preserve	-	%			
+ef6cdc2924	Marketbuddy/PluginUI.cs	218	translate	P1	gil	Gil=Gil#Item:1:0	Gil	
+7c300783fb	Marketbuddy/PluginUI.cs	220	translate	P1	Fixed gil undercut	Fixed=固定#Addon:7982:0;Gil=Gil#Item:1:0	按固定 Gil 金額壓價	glossary: undercut=壓價
+b6adc7543f	Marketbuddy/PluginUI.cs	221	translate	P1	Percentage undercut		按百分比壓價	glossary: undercut=壓價
+d35ea83e61	Marketbuddy/PluginUI.cs	230	preserve	-	{0}%			
+f5a8deb94b	Marketbuddy/PluginUI.cs	230	preserve	-	%			
+5f23983606	Marketbuddy/PluginUI.cs	230	preserve	-				
+7747cb5a38	Marketbuddy/PluginUI.cs	234	translate	P1	{0}gil	Gil=Gil#Item:1:0	{0} Gil	
+851e1547b2	Marketbuddy/PluginUI.cs	266	preserve	-	 └			

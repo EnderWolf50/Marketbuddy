@@ -44,6 +44,7 @@
     </PropertyGroup>
 
     <ItemGroup>
+        <EmbeddedResource Include="Localization\zh-TW.json" />
         <PackageReference Include="DalamudPackager" Version="13.0.0" />
         <Reference Include="Dalamud">
             <HintPath>$(DalamudLibPath)Dalamud.dll</HintPath>
