@@ -54,7 +54,7 @@ a31a02ca8b	Marketbuddy/MarketGuiEventHandler.cs	255	parser	-	,
 03b92375de	Marketbuddy/MarketGuiEventHandler.cs	260	log	-	priceString: '{0}', original: '{1}'			
 6c9b0f6f8e	Marketbuddy/Marketbuddy.cs	23	preserve	-	/mbuddy			
 f095fba61c	Marketbuddy/Marketbuddy.cs	32	preserve	-	Marketbuddy			
-f49361ae1b	Marketbuddy/Marketbuddy.cs	46	translate	P0	Show plugin configuration window.		顯示插件設定視窗。	
+f49361ae1b	Marketbuddy/Marketbuddy.cs	46	translate	P0	Show plugin configuration window.	plugin=插件#glossary	顯示插件設定視窗。	
 410fb7528f	Marketbuddy/Marketbuddy.cs	59	log	-	Error loading plugin			
 36586c7670	Marketbuddy/Marketbuddy.json	4	hardcoded	P0	Less clicks, more gil!	Gil=Gil#Item:1:0	少點幾下，多賺 Gil！	
 112a9f4161	Marketbuddy/Marketbuddy.json	5	hardcoded	P0	Helper for your day-to-day market operations.	Market=市場#Addon:6556:0	協助你處理日常市場操作。	
