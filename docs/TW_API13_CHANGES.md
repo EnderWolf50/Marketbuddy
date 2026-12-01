@@ -15,6 +15,7 @@ The initial API 13 port kept upstream plugin source and behavior and added these
 - `AGENTS.md`: points future maintenance to this record and preserves the scope and addon-validation requirements.
 - `docs/TW_API13_CHANGES.md`: records lineage, reference review and verification.
 - Added Traditional Chinese (Taiwan) interface localization in `Marketbuddy/PluginUI.cs`, `Marketbuddy/MarketGuiEventHandler.cs`, and `Marketbuddy/Marketbuddy.cs`. The project embeds a 26-entry `Localization/zh-TW.json` catalog, audited in `docs/zh-TW-inventory.tsv`, which `Loc.cs` uses when Dalamud reports `UiLanguage == "tw"` and falls back to English for other languages. The manifest `Description` and `Punchline` are hard-coded in Traditional Chinese.
+- Traditional Chinese, gap round: the settings window title goes through `Loc.T` (「Marketbuddy 設定」) with the stable ID `###Marketbuddy config` in `Marketbuddy/PluginUI.cs`.
 
 ## Build and package
 
@@ -53,6 +54,7 @@ Pending in the Taiwan client:
 - Validate CTRL clipboard pricing, stack-size limiting through the custom numeric-input text pointer, and the sell-list overlay position.
 - With automatic confirmation enabled, verify the search-result close action (window node 7/event 2) and retainer confirmation event 21 target the intended controls and list the intended item at the intended price.
 - Verify external IPC lock/unlock pauses and resumes all automation.
+- With Dalamud language set to `tw`, the `/mbuddy` settings window title reads 「Marketbuddy 設定」; in English it reads `Marketbuddy config`.
 - With Dalamud language set to `tw`, open `/mbuddy` and verify Traditional Chinese settings, the retainer overlay, chat errors, and command help. Switch Dalamud to English and verify those strings display in English.
 
 No user decision is required by the source/build checks; runtime acceptance remains pending.

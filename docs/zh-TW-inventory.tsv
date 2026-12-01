@@ -64,7 +64,8 @@ ffa3a8e4fc	Marketbuddy/PluginUI.cs	57	internal-id	-	Marketbuddy_stacklimit
 e52e87cb3c	Marketbuddy/PluginUI.cs	76	internal-id	-				
 9d6e308511	Marketbuddy/PluginUI.cs	81	internal-id	-				
 b44b50a2e2	Marketbuddy/PluginUI.cs	88	translate	P1	undercut	undercut=壓價#glossary	壓價	glossary: undercut=壓價
-5b05cb5e24	Marketbuddy/PluginUI.cs	99	preserve	-	Marketbuddy config			
+5b05cb5e24	Marketbuddy/PluginUI.cs	99	translate	P0	Marketbuddy config		Marketbuddy 設定	
+36d34b2e0f	Marketbuddy/PluginUI.cs	99	internal-id	-				
 78154b1a0a	Marketbuddy/PluginUI.cs	110	translate	P1	Lock commands has been received from these plugins and Marketbuddy operation is fully halted:	Lock=鎖定#Addon:3060:0	已收到下列插件的鎖定指令，Marketbuddy 已完全停止運作：	
 4334b96ed1	Marketbuddy/PluginUI.cs	111	preserve	-	{0}			
 0ef0cf6137	Marketbuddy/PluginUI.cs	111	preserve	-	\n			
@@ -78,8 +79,8 @@ b6ee3ad3b0	Marketbuddy/PluginUI.cs	135	translate	P1	Open price history together 
 7c3e539ddb	Marketbuddy/PluginUI.cs	140	translate	P1	Holding ALT {0}		按住 ALT 會{0}	
 8bd4fe324c	Marketbuddy/PluginUI.cs	140	translate	P1	prevents the above		阻止上述操作	
 31ec83dfe2	Marketbuddy/PluginUI.cs	140	translate	P1	does the above		執行上述操作	
-36d34b2e0f	Marketbuddy/PluginUI.cs	148	internal-id	-				
-45d1a39fff	Marketbuddy/PluginUI.cs	153	internal-id	-				
+45d1a39fff	Marketbuddy/PluginUI.cs	148	internal-id	-				
+b4844586d6	Marketbuddy/PluginUI.cs	153	internal-id	-				
 daadf4f414	Marketbuddy/PluginUI.cs	160	translate	P1	undercut over the selected price	Price=價格#Addon:1952:0;undercut=壓價#glossary	在選取的價格上壓價	glossary: undercut=壓價
 579f248df1	Marketbuddy/PluginUI.cs	164	translate	P1	Clicking a price copies that price with a {0} undercut to the clipboard	Price=價格#Addon:1952:0;undercut=壓價#glossary	點選價格時，將壓價 {0} 後的價格複製到剪貼簿	glossary: undercut=壓價
 3f54fb9702	Marketbuddy/PluginUI.cs	170	translate	P1	Clicking a price sets your price as that price with a {0} undercut	Price=價格#Addon:1952:0;undercut=壓價#glossary	點選價格時，將你的價格設為壓價 {0} 後的價格	glossary: undercut=壓價

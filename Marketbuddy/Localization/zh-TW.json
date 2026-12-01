@@ -10,6 +10,7 @@
   "Limit stack size to": "將打包數量限制為",
   "Limit stack size to ": "將打包數量限制為 ",
   "Lock commands has been received from these plugins and Marketbuddy operation is fully halted:": "已收到下列插件的鎖定指令，Marketbuddy 已完全停止運作：",
+  "Marketbuddy config": "Marketbuddy 設定",
   "Open current prices list when adjusting a price": "調整價格時開啟目前價格列表",
   "Open price history together with current prices list": "開啟目前價格列表時一併開啟交易履歷",
   "Percentage undercut": "按百分比壓價",
