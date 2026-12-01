@@ -96,7 +96,7 @@ namespace Marketbuddy
         {
             if (!SettingsVisible) return;
 
-            if (!ImGui.Begin(Loc.T("Marketbuddy config") + "###Marketbuddy config", ref _settingsVisible,
+            if (!ImGui.Begin(Loc.Label("Marketbuddy config"), ref _settingsVisible,
                     ImGuiWindowFlags.NoResize | ImGuiWindowFlags.NoCollapse | ImGuiWindowFlags.NoScrollbar |
                     ImGuiWindowFlags.NoScrollWithMouse | ImGuiWindowFlags.AlwaysAutoResize))
             {

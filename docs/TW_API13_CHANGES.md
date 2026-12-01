@@ -16,6 +16,7 @@ The initial API 13 port kept upstream plugin source and behavior and added these
 - `docs/TW_API13_CHANGES.md`: records lineage, reference review and verification.
 - Added Traditional Chinese (Taiwan) interface localization in `Marketbuddy/PluginUI.cs`, `Marketbuddy/MarketGuiEventHandler.cs`, and `Marketbuddy/Marketbuddy.cs`. The project embeds a 26-entry `Localization/zh-TW.json` catalog, audited in `docs/zh-TW-inventory.tsv`, which `Loc.cs` uses when Dalamud reports `UiLanguage == "tw"` and falls back to English for other languages. The manifest `Description` and `Punchline` are hard-coded in Traditional Chinese.
 - Traditional Chinese, gap round: the settings window title goes through `Loc.T` (「Marketbuddy 設定」) with the stable ID `###Marketbuddy config` in `Marketbuddy/PluginUI.cs`.
+- Traditional Chinese, review fixes: the settings window title uses `Loc.Label("Marketbuddy config")`, so in English the window ID is upstream's `Marketbuddy config` again (the unconditional `###` suffix had changed it and lost the saved position).
 
 ## Build and package
 
@@ -56,6 +57,7 @@ Pending in the Taiwan client:
 - Verify external IPC lock/unlock pauses and resumes all automation.
 - With Dalamud language set to `tw`, the `/mbuddy` settings window title reads 「Marketbuddy 設定」; in English it reads `Marketbuddy config`.
 - With Dalamud language set to `tw`, open `/mbuddy` and verify Traditional Chinese settings, the retainer overlay, chat errors, and command help. Switch Dalamud to English and verify those strings display in English.
+- Settings window after the review fixes: in English it opens where it was saved before the localization; under `tw` a moved window reopens where it was left.
 
 No user decision is required by the source/build checks; runtime acceptance remains pending.
 
